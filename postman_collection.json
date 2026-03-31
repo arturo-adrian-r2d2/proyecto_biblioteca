@@ -1,0 +1,289 @@
+{
+  "info": {
+    "name": "Proyecto Biblioteca API",
+    "_postman_id": "f2c4f4ec-2e9c-4bd0-a35e-6fca3b2b5b07",
+    "description": "Coleccion para probar la API del proyecto Biblioteca.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Autores",
+      "item": [
+        {
+          "name": "Listar autores",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/autores"
+          }
+        },
+        {
+          "name": "Crear autor",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Gabriel\",\n  \"apellido\": \"Garcia Marquez\",\n  \"nacionalidad\": \"Colombiana\",\n  \"fecha_nacimiento\": \"1927-03-06\"\n}"
+            },
+            "url": "{{baseUrl}}/api/biblioteca/autores"
+          }
+        },
+        {
+          "name": "Obtener autor por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/autores/1"
+          }
+        },
+        {
+          "name": "Actualizar autor",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Gabriel\",\n  \"apellido\": \"Garcia Marquez\",\n  \"nacionalidad\": \"Colombiana\",\n  \"fecha_nacimiento\": \"1927-03-06\"\n}"
+            },
+            "url": "{{baseUrl}}/api/biblioteca/autores/1"
+          }
+        },
+        {
+          "name": "Eliminar autor",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/autores/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Categorias",
+      "item": [
+        {
+          "name": "Listar categorias",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/categorias"
+          }
+        },
+        {
+          "name": "Crear categoria",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Realismo magico\",\n  \"descripcion\": \"Novela latinoamericana\"\n}"
+            },
+            "url": "{{baseUrl}}/api/biblioteca/categorias"
+          }
+        },
+        {
+          "name": "Obtener categoria por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/categorias/1"
+          }
+        },
+        {
+          "name": "Actualizar categoria",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Realismo magico\",\n  \"descripcion\": \"Novela latinoamericana\"\n}"
+            },
+            "url": "{{baseUrl}}/api/biblioteca/categorias/1"
+          }
+        },
+        {
+          "name": "Eliminar categoria",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/categorias/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Libros",
+      "item": [
+        {
+          "name": "Listar libros",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/libros"
+          }
+        },
+        {
+          "name": "Crear libro",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"titulo\": \"Cien anos de soledad\",\n  \"isbn\": \"978-0307474728\",\n  \"anio_publicacion\": 1967,\n  \"stock\": 5,\n  \"disponible\": true,\n  \"autor\": 1,\n  \"categoria\": 1\n}"
+            },
+            "url": "{{baseUrl}}/api/biblioteca/libros"
+          }
+        },
+        {
+          "name": "Obtener libro por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/libros/1"
+          }
+        },
+        {
+          "name": "Actualizar libro",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"titulo\": \"Cien anos de soledad\",\n  \"isbn\": \"978-0307474728\",\n  \"anio_publicacion\": 1967,\n  \"stock\": 5,\n  \"disponible\": true,\n  \"autor\": 1,\n  \"categoria\": 1\n}"
+            },
+            "url": "{{baseUrl}}/api/biblioteca/libros/1"
+          }
+        },
+        {
+          "name": "Eliminar libro",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/libros/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Prestamos",
+      "item": [
+        {
+          "name": "Listar prestamos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/prestamos"
+          }
+        },
+        {
+          "name": "Crear prestamo",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre_estudiante\": \"Juan Perez\",\n  \"email_estudiante\": \"juan@example.com\",\n  \"libro\": 1,\n  \"fecha_devolucion\": \"2026-04-15\",\n  \"estado\": \"ACTIVO\"\n}"
+            },
+            "url": "{{baseUrl}}/api/biblioteca/prestamos"
+          }
+        },
+        {
+          "name": "Obtener prestamo por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/prestamos/1"
+          }
+        },
+        {
+          "name": "Actualizar prestamo",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre_estudiante\": \"Juan Perez\",\n  \"email_estudiante\": \"juan@example.com\",\n  \"libro\": 1,\n  \"fecha_devolucion\": \"2026-04-15\",\n  \"estado\": \"DEVUELTO\"\n}"
+            },
+            "url": "{{baseUrl}}/api/biblioteca/prestamos/1"
+          }
+        },
+        {
+          "name": "Eliminar prestamo",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/prestamos/1"
+          }
+        },
+        {
+          "name": "Reporte de prestamos activos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/biblioteca/prestamos/activos"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Swagger",
+      "item": [
+        {
+          "name": "Ver schema OpenAPI",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/swagger.json"
+          }
+        }
+      ]
+    }
+  ]
+}
